@@ -7,31 +7,25 @@ web yönetim paneli, kendi alan adınızda ürün vitrini ve tek sayfalık tanı
 toplar. Barkodlu satış, cari ve veresiye, stok, kasa takibi, Z raporu, mal kabul, alış faturası,
 iade ve raporlar aynı veriyle çalışır.
 
-> Bu depoda **kaynak kod bulunmaz**. Yalnızca kurulum paketleri (GitHub Releases) ve tanıtım
-> içerikleri yer alır. Kurulum, alan adı ve uygulama teslimi Öztürk WebTech tarafından yapılır.
+> Bu depoda **kaynak kod bulunmaz** ve kurulum paketleri yayınlanmaz. Yalnızca tanıtım
+> içerikleri yer alır. Kurulum paketleri elden teslim edilir; kurulum, alan adı ve uygulama
+> teslimi Öztürk WebTech tarafından yapılır.
 
 ---
 
-## İndir
-
-| Kurulum | Sürüm | SHA-256 |
-|---|---|---|
-| [SahaSatis-php-api-1.23.0.zip](https://github.com/ozturkweb/saha-satis/releases/download/v1.23.0/SahaSatis-php-api-1.23.0.zip) | Sunucu paketi 1.23.0 (panel + vitrin + tanıtım sitesi + API) | `5c07e303fa03391e784e621fbbb1767459ac3bb460af59579928864a13c55440` |
-| [SahaSatis-1.22.0.apk](https://github.com/ozturkweb/saha-satis/releases/download/v1.23.0/SahaSatis-1.22.0.apk) | Android uygulaması 1.22.0 | `df9cccf5aade0aba1db796838cdd639d59057f1554297caf6c73a409839f8927` |
-
-- Tüm sürümler: [Releases](https://github.com/ozturkweb/saha-satis/releases)
-- Sunucu paketi PHP 8.2+ ve MySQL 5.7/8 kullanan cPanel hosting hesabına kurulur.
-- Android uygulaması Android 8.0 ve üzeri telefonlarda çalışır; sunucu adresi uygulamaya tanımlanır.
-
-### Kurulum
+## Kurulum ve teslim
 
 Her işletme kendi alan adı, kendi cPanel hesabı ve kendi MySQL veritabanıyla çalışır; veriler
 başka işletmelerle aynı havuzda tutulmaz. Kurulumu, alan adını ve telefon kurulumlarını biz
 üstleniriz; işletmenize hazır olarak teslim edilir.
 
-- **Sunucu paketi:** yönetim paneli, ürün vitrini, tanıtım sitesi ve mobil uygulamanın bağlandığı API.
-- **Android uygulaması:** sahada satış, tahsilat, alış, iade, sayım ve rota işlemleri; internet
-  olmasa da çalışır, bağlantı gelince kendiliğinden eşitlenir.
+- **Sunucu:** PHP 8.2+ ve MySQL 5.7/8 kullanan cPanel hosting hesabı. Yönetim paneli, ürün vitrini,
+  tanıtım sitesi ve mobil uygulamanın bağlandığı API burada çalışır.
+- **Android uygulaması:** Android 8.0 ve üzeri telefonlarda çalışır; sunucu adresi uygulamaya
+  tanımlanır. Sahada satış, tahsilat, alış, iade, sayım ve rota işlemleri; internet olmasa da
+  çalışır, bağlantı gelince kendiliğinden eşitlenir.
+
+Kurulum ve satış için bizimle iletişime geçin.
 
 ---
 
